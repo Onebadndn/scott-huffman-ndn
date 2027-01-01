@@ -22,6 +22,7 @@ This repository documents what we are actively building with **Grok**, **Grok Bo
 ### 1. *Whispers from Little Star* (Four-Part Series)
 A four-part historical and scientific series culminating on **December 31, 2026**. The series pairs primary-source Indigenous history (including Chief White Eyes and the 1778 Treaty of Fort Pitt) with accessible science storytelling and original animated steampunk promos produced using Grok Bot and Grok Build.
 - Details: [`docs/whispers-from-little-star.md`](docs/whispers-from-little-star.md)
+- January 1, 2027 update: [`docs/2027-01-01-whispers-update.md`](docs/2027-01-01-whispers-update.md)
 
 ### 2. Grok Build & Grok Bot Workflows
 A practical, real-world builder stack run from Oklahoma:
@@ -48,6 +49,9 @@ Hosted by **Christy & Scott Huffman** on **Thursday, December 31, 2026, from 6:0
 
 | Project / Proof | Public Link |
 | --- | --- |
+| Lion of the Legion: Capt. Michael Rudulph in 30 Seconds (Jan 1, 2027, pinned 31s short) | [View Post](https://x.com/ScottHuffmanndn/status/2139064703444017503) |
+| Lion of the Legion: Capt. Michael Rudulph (Jan 1, 2027, full video) | [View Post](https://x.com/ScottHuffmanndn/status/2139031135879664012) |
+| Whispers from Little Star, Ep. 1: Chief White Eyes (Jan 1, 2027) | [View Post](https://x.com/ScottHuffmanndn/status/2139031955408875671) |
 | Live X Profile | [x.com/ScottHuffmanndn](https://x.com/ScottHuffmanndn) |
 | Builder Story — "Turning wrenches since I was ten. Now I'm a robot boss." (68s video) | [View Post](https://x.com/ScottHuffmanndn/status/2131288690932515013) |
 | Grok Bot + Grok Build Showcase (59s video reply) | [View Post](https://x.com/ScottHuffmanndn/status/2137245112937722192) |
